@@ -8,7 +8,7 @@ load_dotenv(BASE_DIR / ".env")
 
 TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN")
 KINOPOISK_TOKEN = os.getenv("KINOPOISK_TOKEN")
-ZEXKORA_TOKEN = os.getenv("ZEXKORA_TOKEN")
+KINOPOISK_REGION = os.getenv("KINOPOISK_REGION", "").strip().lower()
 
 DB_PATH = BASE_DIR / "movies.db"
 

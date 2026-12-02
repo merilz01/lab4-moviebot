@@ -1,4 +1,6 @@
 .env
+.env.*
+!.env.example
 .venv/
 .venv-local/
 __pycache__/
@@ -8,3 +10,6 @@ __pycache__/
 *.db-wal
 *.db-shm
 .ruff_cache/
+.ipynb_checkpoints/
+.DS_Store
+~$*.docx
